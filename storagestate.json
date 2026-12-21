@@ -1,0 +1,15 @@
+{
+  "cookies": [
+    {
+      "name": "zipzn",
+      "value": "hyd2-1",
+      "domain": "i.ibb.co",
+      "path": "/",
+      "expires": 1797863761.361984,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": []
+}

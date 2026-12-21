@@ -1,0 +1,3 @@
+﻿username,password,expectedresult
+jimmydoe@gmail.com,Santorini@123,Login Successfully
+jimmydoe@gmail.com,Santorini@1,Incorrect email or password.
